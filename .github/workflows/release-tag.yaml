@@ -36,7 +36,7 @@ jobs:
   # examples naming the served version, the CHART_VERSION placeholders and the vendored digests. Pinned like the
   # publisher, to the same release (rule 9). hack/validate-release-wiring.py keeps this chain.
   preflight:
-    uses: krateo-blueprints/charts/.github/workflows/release-preflight.yaml@70095ab05f1c5dc6c8dd39d0b1fdbbc7382a841c # 1.4.3
+    uses: krateo-blueprints/charts/.github/workflows/release-preflight.yaml@b93c2a34f240cbc85e9e3f22e7c8df7d89eba74c # 1.15.2
     with:
       version: ${{ github.ref_name }}
 
